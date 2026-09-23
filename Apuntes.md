@@ -1,4 +1,6 @@
 **21/09**
+
+
 Cd .. (sube de nivel)
 
 
@@ -17,6 +19,8 @@ Git status/(fetch/pull ) para igualar nube y local
 
 
 **23/09**
+
+
 Mejor definir la variable antes de imprimirla para evitar errores
 
 
